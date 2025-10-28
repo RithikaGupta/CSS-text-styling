@@ -1,0 +1,40 @@
+<html>
+
+<head>
+    <title>
+        Text Decoration
+    </title>
+    <style>
+        h1 {
+            text-decoration: overline;
+            text-transform: capitalize;
+            }
+              h2 {
+                text-decoration: line-through; 
+                text-transform: uppercase;
+            }
+              h3 {
+                text-decoration: underline; 
+                text-transform: lowercase;
+            }
+              h4 {
+                text-decoration: underline overline; 
+                text-transform: capitalize;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>
+            pranika 
+        </h1>
+        <h2>
+            pranika
+        </h2>
+        <h3>
+            PRANIKA 
+        </h3>
+<h4>
+    PRANIKA
+</h4>
+</body>
+</html>
